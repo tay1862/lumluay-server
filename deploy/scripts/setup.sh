@@ -68,7 +68,7 @@ docker compose -f docker-compose.prod.yml run --rm certbot certonly \
     --no-eff-email \
     -d "${DOMAIN}" \
     -d "api.${DOMAIN}" \
-    -d "app.${DOMAIN}" \
+    -d "pos.${DOMAIN}" \
     -d "insights.${DOMAIN}"
 
 # Stop nginx
@@ -84,7 +84,7 @@ echo "════════════════════════�
 echo "  Deployment complete!"
 echo ""
 echo "  API:      https://api.${DOMAIN}"
-echo "  App:      https://app.${DOMAIN}"
+echo "  POS:      https://pos.${DOMAIN}"
 echo "  Insights: https://insights.${DOMAIN}"
 echo ""
 echo "  Logs:     docker compose -f docker-compose.prod.yml logs -f"

@@ -35,7 +35,7 @@ Before running setup, point these DNS records to your VPS IP:
 |------|------|-------|
 | A | kanghan.site | YOUR_VPS_IP |
 | A | api.kanghan.site | YOUR_VPS_IP |
-| A | app.kanghan.site | YOUR_VPS_IP |
+| A | pos.kanghan.site | YOUR_VPS_IP |
 | A | insights.kanghan.site | YOUR_VPS_IP |
 
 ## Commands

@@ -18,7 +18,7 @@ insightsServer:
 # Configuration for the web server.
 webServer:
   port: 8082
-  publicHost: app-staging.kanghan.site
+  publicHost: pos-staging.kanghan.site
   publicPort: 443
   publicScheme: https
 
