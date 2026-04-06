@@ -1,0 +1,26 @@
+class: Receipt
+table: receipts
+fields:
+  storeId: UuidValue
+  receiptNumber: String
+  employeeId: UuidValue
+  customerId: UuidValue?
+  subtotal: double, default=0
+  discountTotal: double, default=0
+  taxTotal: double, default=0
+  total: double, default=0
+  currency: String, default='LAK'
+  exchangeRate: double, default=1
+  diningOption: String, default='dine_in'
+  status: String, default='completed'
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  receipt_store_idx:
+    fields: storeId
+  receipt_created_idx:
+    fields: storeId, createdAt
+  receipt_employee_idx:
+    fields: employeeId
+  receipt_customer_idx:
+    fields: customerId

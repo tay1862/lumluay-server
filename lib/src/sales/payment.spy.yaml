@@ -1,0 +1,12 @@
+class: Payment
+table: payments
+fields:
+  receiptId: UuidValue
+  method: String, default='cash'
+  amount: double, default=0
+  currency: String, default='LAK'
+  reference: String?
+  createdAt: DateTime
+indexes:
+  payment_receipt_idx:
+    fields: receiptId

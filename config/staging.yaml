@@ -1,0 +1,50 @@
+# Lumluay POS — Staging Configuration
+# The staging environment resembles production as closely as possible.
+
+# Configuration for the main API server.
+apiServer:
+  port: 8080
+  publicHost: api-staging.kanghan.site
+  publicPort: 443
+  publicScheme: https
+
+# Configuration for the Insights server.
+insightsServer:
+  port: 8081
+  publicHost: insights-staging.kanghan.site
+  publicPort: 443
+  publicScheme: https
+
+# Configuration for the web server.
+webServer:
+  port: 8082
+  publicHost: app-staging.kanghan.site
+  publicPort: 443
+  publicScheme: https
+
+# Database — connects to staging PostgreSQL.
+database:
+  host: db-staging.kanghan.site
+  port: 5432
+  name: lumluay_staging
+  user: postgres
+  requireSsl: true
+
+# Redis — enable for rate limiting and caching in staging.
+redis:
+  enabled: true
+  host: redis-staging.kanghan.site
+  port: 6379
+
+maxRequestSize: 524288 # The maximum size of requests allowed in bytes
+
+sessionLogs:
+# persistentEnabled: true
+# consoleEnabled: true
+# consoleLogFormat: json # Defaults to "json", options are "text" or "json"
+
+# futureCallExecutionEnabled: true # Defaults to true
+
+#futureCall:
+#  concurrencyLimit: 1 # Defaults to 1, a negative or null value removes the limit
+#  scanInterval: 5000 # Unit in milliseconds, defaults to 5000

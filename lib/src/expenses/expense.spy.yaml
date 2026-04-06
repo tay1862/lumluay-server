@@ -1,0 +1,16 @@
+class: Expense
+table: expenses
+fields:
+  storeId: UuidValue
+  categoryId: UuidValue?
+  description: String?
+  amount: double, default=0
+  currency: String, default='LAK'
+  date: DateTime
+  employeeId: UuidValue?
+  receiptImagePath: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  expense_store_date_idx:
+    fields: storeId, date

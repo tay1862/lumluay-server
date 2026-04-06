@@ -1,0 +1,8 @@
+class: VariantGroup
+table: variant_groups
+fields:
+  itemId: UuidValue
+  name: String
+  sortOrder: int, default=0
+  createdAt: DateTime
+  updatedAt: DateTime

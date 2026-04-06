@@ -1,0 +1,14 @@
+class: Employee
+table: employees
+fields:
+  storeId: UuidValue
+  name: String
+  pinHash: String
+  pinSalt: String?
+  roleId: UuidValue?
+  active: bool, default=true
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  employee_store_idx:
+    fields: storeId

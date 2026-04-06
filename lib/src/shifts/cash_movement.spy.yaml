@@ -1,0 +1,11 @@
+class: CashMovement
+table: cash_movements
+fields:
+  shiftId: UuidValue
+  type: String
+  amount: double, default=0
+  reason: String?
+  createdAt: DateTime
+indexes:
+  cash_movement_shift_idx:
+    fields: shiftId

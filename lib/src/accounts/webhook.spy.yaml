@@ -1,0 +1,9 @@
+class: Webhook
+table: webhooks
+fields:
+  accountId: UuidValue
+  url: String
+  events: String?
+  active: bool, default=true
+  secret: String
+  createdAt: DateTime

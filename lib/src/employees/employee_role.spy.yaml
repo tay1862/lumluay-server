@@ -1,0 +1,8 @@
+class: EmployeeRole
+table: employee_roles
+fields:
+  storeId: UuidValue
+  name: String
+  permissions: String?
+  createdAt: DateTime
+  updatedAt: DateTime

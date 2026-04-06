@@ -1,0 +1,9 @@
+class: ItemTaxRate
+table: item_tax_rates
+fields:
+  itemId: UuidValue
+  taxRateId: UuidValue
+indexes:
+  item_tax_rate_idx:
+    fields: itemId, taxRateId
+    unique: true

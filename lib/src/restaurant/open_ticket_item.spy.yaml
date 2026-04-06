@@ -1,0 +1,19 @@
+class: OpenTicketItem
+table: open_ticket_items
+fields:
+  ticketId: UuidValue
+  itemId: UuidValue?
+  variantId: UuidValue?
+  name: String
+  quantity: double, default=1
+  unitPrice: double, default=0
+  discount: double, default=0
+  total: double, default=0
+  modifiers: String?
+  notes: String?
+  kdsStatus: String, default='pending'
+  kdsStation: String?
+  createdAt: DateTime
+indexes:
+  open_ticket_item_ticket_idx:
+    fields: ticketId

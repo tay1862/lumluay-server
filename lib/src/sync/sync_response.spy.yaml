@@ -1,0 +1,5 @@
+class: SyncResponse
+fields:
+  records: List<SyncRecord>
+  serverTimestamp: DateTime
+  hasMore: bool, default=false

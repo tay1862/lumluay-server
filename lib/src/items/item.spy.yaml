@@ -1,0 +1,24 @@
+class: Item
+table: items
+fields:
+  storeId: UuidValue
+  categoryId: UuidValue?
+  name: String
+  sku: String?
+  barcode: String?
+  price: double, default=0
+  cost: double?
+  taxGroupId: UuidValue?
+  trackStock: bool, default=false
+  soldByWeight: bool, default=false
+  imagePath: String?
+  active: bool, default=true
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  item_store_idx:
+    fields: storeId
+  item_barcode_idx:
+    fields: barcode
+  item_sku_idx:
+    fields: sku

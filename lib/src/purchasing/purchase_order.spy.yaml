@@ -1,0 +1,10 @@
+class: PurchaseOrder
+table: purchase_orders
+fields:
+  storeId: UuidValue
+  supplierId: UuidValue?
+  status: String, default='draft'
+  total: double, default=0
+  currency: String, default='LAK'
+  createdAt: DateTime
+  updatedAt: DateTime

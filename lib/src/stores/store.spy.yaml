@@ -1,0 +1,18 @@
+class: Store
+table: stores
+fields:
+  uuid: UuidValue
+  name: String
+  address: String?
+  phone: String?
+  currency: String, default='LAK'
+  timezone: String, default='Asia/Vientiane'
+  logo: String?
+  secondaryCurrencies: String?
+  exchangeRates: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  store_uuid_idx:
+    fields: uuid
+    unique: true

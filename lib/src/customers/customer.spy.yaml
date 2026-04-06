@@ -1,0 +1,20 @@
+class: Customer
+table: customers
+fields:
+  storeId: UuidValue
+  name: String
+  phone: String?
+  email: String?
+  address: String?
+  notes: String?
+  loyaltyPoints: int, default=0
+  totalSpent: double, default=0
+  visitCount: int, default=0
+  birthday: DateTime?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  customer_store_idx:
+    fields: storeId
+  customer_phone_idx:
+    fields: phone

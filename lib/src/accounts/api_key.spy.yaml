@@ -1,0 +1,13 @@
+class: ApiKey
+table: api_keys
+fields:
+  accountId: UuidValue
+  keyHash: String
+  name: String
+  permissions: String?
+  active: bool, default=true
+  createdAt: DateTime
+indexes:
+  api_key_hash_idx:
+    fields: keyHash
+    unique: true

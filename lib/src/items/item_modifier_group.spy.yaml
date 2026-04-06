@@ -1,0 +1,9 @@
+class: ItemModifierGroup
+table: item_modifier_groups
+fields:
+  itemId: UuidValue
+  modifierGroupId: UuidValue
+indexes:
+  item_modifier_idx:
+    fields: itemId, modifierGroupId
+    unique: true

@@ -1,0 +1,17 @@
+class: Shift
+table: shifts
+fields:
+  storeId: UuidValue
+  employeeId: UuidValue
+  openedAt: DateTime
+  closedAt: DateTime?
+  openingCash: double, default=0
+  closingCash: double?
+  expectedCash: double?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  shift_store_idx:
+    fields: storeId
+  shift_employee_idx:
+    fields: employeeId

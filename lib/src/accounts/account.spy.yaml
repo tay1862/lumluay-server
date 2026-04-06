@@ -1,0 +1,15 @@
+class: Account
+table: accounts
+fields:
+  uuid: UuidValue
+  email: String
+  passwordHash: String
+  name: String
+  createdAt: DateTime
+indexes:
+  account_email_idx:
+    fields: email
+    unique: true
+  account_uuid_idx:
+    fields: uuid
+    unique: true

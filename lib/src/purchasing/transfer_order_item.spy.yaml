@@ -1,0 +1,7 @@
+class: TransferOrderItem
+table: transfer_order_items
+fields:
+  transferId: UuidValue
+  itemId: UuidValue
+  variantId: UuidValue?
+  quantity: double, default=0

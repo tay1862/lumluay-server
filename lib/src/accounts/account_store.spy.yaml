@@ -1,0 +1,9 @@
+class: AccountStore
+table: account_stores
+fields:
+  accountId: UuidValue
+  storeId: UuidValue
+indexes:
+  acct_store_idx:
+    fields: accountId, storeId
+    unique: true

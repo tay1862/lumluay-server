@@ -1,0 +1,11 @@
+class: Setting
+table: settings
+fields:
+  storeId: UuidValue
+  key: String
+  value: String?
+  updatedAt: DateTime
+indexes:
+  setting_store_key_idx:
+    fields: storeId, key
+    unique: true

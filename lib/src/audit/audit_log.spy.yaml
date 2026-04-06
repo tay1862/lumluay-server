@@ -1,0 +1,17 @@
+class: AuditLog
+table: audit_logs
+fields:
+  storeId: UuidValue
+  employeeId: UuidValue?
+  action: String
+  entityType: String?
+  entityId: String?
+  oldValues: String?
+  newValues: String?
+  ipAddress: String?
+  createdAt: DateTime
+indexes:
+  audit_store_created_idx:
+    fields: storeId, createdAt
+  audit_entity_idx:
+    fields: entityType, entityId

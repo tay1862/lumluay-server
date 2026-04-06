@@ -1,0 +1,12 @@
+class: InventoryLevel
+table: inventory_levels
+fields:
+  itemId: UuidValue
+  variantId: UuidValue?
+  storeId: UuidValue
+  quantity: double, default=0
+  lowStockThreshold: double?
+  updatedAt: DateTime
+indexes:
+  inv_level_item_store_idx:
+    fields: itemId, storeId

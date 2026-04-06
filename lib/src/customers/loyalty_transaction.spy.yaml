@@ -1,0 +1,12 @@
+class: LoyaltyTransaction
+table: loyalty_transactions
+fields:
+  customerId: UuidValue
+  receiptId: UuidValue?
+  points: int
+  type: String
+  description: String?
+  createdAt: DateTime
+indexes:
+  loyalty_tx_customer_idx:
+    fields: customerId

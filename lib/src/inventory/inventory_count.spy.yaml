@@ -1,0 +1,7 @@
+class: InventoryCount
+table: inventory_counts
+fields:
+  storeId: UuidValue
+  status: String, default='in_progress'
+  createdAt: DateTime
+  completedAt: DateTime?

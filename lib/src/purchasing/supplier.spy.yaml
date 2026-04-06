@@ -1,0 +1,10 @@
+class: Supplier
+table: suppliers
+fields:
+  storeId: UuidValue
+  name: String
+  phone: String?
+  email: String?
+  address: String?
+  createdAt: DateTime
+  updatedAt: DateTime

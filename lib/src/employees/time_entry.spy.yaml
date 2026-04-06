@@ -1,0 +1,7 @@
+class: TimeEntry
+table: time_entries
+fields:
+  employeeId: UuidValue
+  clockIn: DateTime
+  clockOut: DateTime?
+  createdAt: DateTime

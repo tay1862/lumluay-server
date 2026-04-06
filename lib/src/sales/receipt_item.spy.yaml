@@ -1,0 +1,18 @@
+class: ReceiptItem
+table: receipt_items
+fields:
+  receiptId: UuidValue
+  itemId: UuidValue?
+  variantId: UuidValue?
+  name: String
+  quantity: double, default=1
+  unitPrice: double, default=0
+  discount: double, default=0
+  tax: double, default=0
+  total: double, default=0
+  modifiers: String?
+  notes: String?
+  createdAt: DateTime
+indexes:
+  receipt_item_receipt_idx:
+    fields: receiptId

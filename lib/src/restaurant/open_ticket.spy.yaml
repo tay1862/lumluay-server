@@ -1,0 +1,19 @@
+class: OpenTicket
+table: open_tickets
+fields:
+  storeId: UuidValue
+  employeeId: UuidValue?
+  customerId: UuidValue?
+  tableId: UuidValue?
+  ticketName: String?
+  diningOption: String, default='dine_in'
+  subtotal: double, default=0
+  discountTotal: double, default=0
+  taxTotal: double, default=0
+  total: double, default=0
+  status: String, default='open'
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  open_ticket_store_idx:
+    fields: storeId

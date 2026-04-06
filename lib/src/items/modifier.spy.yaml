@@ -1,0 +1,8 @@
+class: Modifier
+table: modifiers
+fields:
+  modifierGroupId: UuidValue
+  name: String
+  priceAdjustment: double, default=0
+  createdAt: DateTime
+  updatedAt: DateTime

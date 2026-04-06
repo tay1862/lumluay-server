@@ -1,0 +1,11 @@
+class: TaxRate
+table: tax_rates
+fields:
+  storeId: UuidValue
+  name: String
+  rate: double, default=0
+  isInclusive: bool, default=false
+  isDefault: bool, default=false
+  country: String, default='LA'
+  createdAt: DateTime
+  updatedAt: DateTime

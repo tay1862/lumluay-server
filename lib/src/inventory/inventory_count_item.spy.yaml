@@ -1,0 +1,8 @@
+class: InventoryCountItem
+table: inventory_count_items
+fields:
+  countId: UuidValue
+  itemId: UuidValue
+  variantId: UuidValue?
+  expectedQty: double, default=0
+  countedQty: double?

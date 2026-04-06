@@ -1,0 +1,15 @@
+class: Variant
+table: variants
+fields:
+  variantGroupId: UuidValue
+  itemId: UuidValue
+  name: String
+  sku: String?
+  barcode: String?
+  price: double, default=0
+  cost: double?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  variant_item_idx:
+    fields: itemId

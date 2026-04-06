@@ -1,0 +1,50 @@
+# Lumluay POS — Production Configuration
+# Deployed via Docker Compose with Nginx reverse proxy.
+
+# Configuration for the main API server.
+apiServer:
+  port: 8080
+  publicHost: api.kanghan.site
+  publicPort: 443
+  publicScheme: https
+
+# Configuration for the Insights server.
+insightsServer:
+  port: 8081
+  publicHost: insights.kanghan.site
+  publicPort: 443
+  publicScheme: https
+
+# Configuration for the web server.
+webServer:
+  port: 8082
+  publicHost: app.kanghan.site
+  publicPort: 443
+  publicScheme: https
+
+# Database — connects to PostgreSQL container via Docker internal network.
+database:
+  host: postgres
+  port: 5432
+  name: lumluay
+  user: postgres
+  requireSsl: false
+
+# Redis — connects to Redis container via Docker internal network.
+redis:
+  enabled: true
+  host: redis
+  port: 6379
+
+maxRequestSize: 524288 # The maximum size of requests allowed in bytes
+
+sessionLogs:
+  consoleEnabled: false
+# persistentEnabled: true
+# consoleLogFormat: json # Defaults to "json", options are "text" or "json"
+
+# futureCallExecutionEnabled: true # Defaults to true
+
+#futureCall:
+#  concurrencyLimit: 1 # Defaults to 1, a negative or null value removes the limit
+#  scanInterval: 5000 # Unit in milliseconds, defaults to 5000

@@ -1,0 +1,9 @@
+class: ProductionLog
+table: production_logs
+fields:
+  storeId: UuidValue
+  recipeId: UuidValue
+  quantityProduced: double
+  employeeId: UuidValue?
+  notes: String?
+  createdAt: DateTime

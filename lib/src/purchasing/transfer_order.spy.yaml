@@ -1,0 +1,8 @@
+class: TransferOrder
+table: transfer_orders
+fields:
+  fromStoreId: UuidValue
+  toStoreId: UuidValue
+  status: String, default='pending'
+  createdAt: DateTime
+  updatedAt: DateTime

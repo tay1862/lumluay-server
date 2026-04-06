@@ -1,0 +1,9 @@
+class: ModifierGroup
+table: modifier_groups
+fields:
+  storeId: UuidValue
+  name: String
+  minSelect: int, default=0
+  maxSelect: int, default=1
+  createdAt: DateTime
+  updatedAt: DateTime

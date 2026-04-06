@@ -1,0 +1,7 @@
+class: KdsRouting
+table: kds_routing
+fields:
+  storeId: UuidValue
+  categoryId: UuidValue
+  station: String, default='kitchen'
+  createdAt: DateTime

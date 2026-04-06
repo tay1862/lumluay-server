@@ -1,0 +1,13 @@
+class: StockAdjustment
+table: stock_adjustments
+fields:
+  storeId: UuidValue
+  itemId: UuidValue
+  variantId: UuidValue?
+  quantityChange: double
+  reason: String?
+  employeeId: UuidValue?
+  createdAt: DateTime
+indexes:
+  stock_adj_store_idx:
+    fields: storeId, createdAt

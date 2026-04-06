@@ -1,0 +1,8 @@
+class: ExpenseCategory
+table: expense_categories
+fields:
+  storeId: UuidValue
+  name: String
+  icon: String?
+  createdAt: DateTime
+  updatedAt: DateTime

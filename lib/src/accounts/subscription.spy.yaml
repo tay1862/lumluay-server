@@ -1,0 +1,12 @@
+class: Subscription
+table: subscriptions
+fields:
+  accountId: UuidValue
+  plan: String, default='free'
+  status: String, default='active'
+  activatedAt: DateTime
+  expiresAt: DateTime?
+  activatedByAdmin: String?
+indexes:
+  sub_account_idx:
+    fields: accountId

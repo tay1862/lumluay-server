@@ -1,0 +1,15 @@
+class: RestaurantTable
+table: restaurant_tables
+fields:
+  storeId: UuidValue
+  name: String
+  seats: int, default=4
+  zone: String?
+  posX: double, default=0
+  posY: double, default=0
+  status: String, default='available'
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  rest_table_store_idx:
+    fields: storeId

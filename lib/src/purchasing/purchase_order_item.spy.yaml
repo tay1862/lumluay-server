@@ -1,0 +1,8 @@
+class: PurchaseOrderItem
+table: purchase_order_items
+fields:
+  poId: UuidValue
+  itemId: UuidValue
+  variantId: UuidValue?
+  quantity: double, default=0
+  cost: double, default=0

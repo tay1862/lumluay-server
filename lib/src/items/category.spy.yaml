@@ -1,0 +1,14 @@
+class: Category
+table: categories
+fields:
+  storeId: UuidValue
+  name: String
+  color: String?
+  icon: String?
+  sortOrder: int, default=0
+  active: bool, default=true
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  category_store_idx:
+    fields: storeId

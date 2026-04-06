@@ -1,0 +1,7 @@
+class: SyncRecord
+fields:
+  entityTable: String
+  rowId: String
+  action: String
+  payload: String
+  timestamp: DateTime

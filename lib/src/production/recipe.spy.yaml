@@ -1,0 +1,10 @@
+class: Recipe
+table: recipes
+fields:
+  storeId: UuidValue
+  finishedItemId: UuidValue
+  outputQuantity: double, default=1
+  notes: String?
+  active: bool, default=true
+  createdAt: DateTime
+  updatedAt: DateTime

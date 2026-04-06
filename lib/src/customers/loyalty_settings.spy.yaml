@@ -1,0 +1,8 @@
+class: LoyaltySetting
+table: loyalty_settings
+fields:
+  storeId: UuidValue
+  pointsPerCurrency: double, default=1
+  currencyPerPoint: double, default=1
+  createdAt: DateTime
+  updatedAt: DateTime

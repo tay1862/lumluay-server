@@ -1,0 +1,7 @@
+class: RecipeItem
+table: recipe_items
+fields:
+  recipeId: UuidValue
+  ingredientItemId: UuidValue
+  quantity: double, default=1
+  createdAt: DateTime

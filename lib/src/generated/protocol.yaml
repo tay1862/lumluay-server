@@ -1,0 +1,130 @@
+account:
+  - register:
+  - login:
+  - getSubscription:
+  - activateSubscription:
+  - deactivateSubscription:
+  - isSubscriptionValid:
+  - linkStore:
+  - getLinkedStores:
+dashboard:
+  - overview:
+  - dailySales:
+  - allAccounts:
+  - salesByPaymentMethod:
+audit:
+  - listAuditLogs:
+  - saveAuditLog:
+  - bulkSaveAuditLogs:
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+customer:
+  - listCustomers:
+  - getCustomer:
+  - saveCustomer:
+  - deleteCustomer:
+  - getLoyaltySettings:
+  - saveLoyaltySettings:
+  - getLoyaltyHistory:
+  - addLoyaltyTransaction:
+employee:
+  - listEmployees:
+  - getEmployee:
+  - saveEmployee:
+  - deactivateEmployee:
+  - listRoles:
+  - saveRole:
+  - deleteRole:
+  - getTimeEntries:
+  - saveTimeEntry:
+apiKey:
+  - createApiKey:
+  - listApiKeys:
+  - revokeApiKey:
+  - createWebhook:
+  - listWebhooks:
+  - updateWebhook:
+  - deleteWebhook:
+expense:
+  - listExpenses:
+  - saveExpense:
+  - deleteExpense:
+  - listCategories:
+  - saveCategory:
+  - deleteCategory:
+greeting:
+  - hello:
+inventory:
+  - getInventoryLevels:
+  - saveInventoryLevel:
+  - createAdjustment:
+  - createCount:
+  - completeCount:
+  - listPurchaseOrders:
+  - savePurchaseOrder:
+  - listTransferOrders:
+item:
+  - listItems:
+  - getItem:
+  - saveItem:
+  - deleteItem:
+  - bulkSaveItems:
+  - listCategories:
+  - saveCategory:
+  - deleteCategory:
+  - listVariants:
+  - saveVariant:
+  - listVariantGroups:
+  - saveVariantGroup:
+  - listModifierGroups:
+  - saveModifierGroup:
+  - listModifiers:
+  - saveModifier:
+  - searchItems:
+restaurant:
+  - listTables:
+  - saveTable:
+  - deleteTable:
+  - listOpenTickets:
+  - saveOpenTicket:
+  - getTicketItems:
+  - saveTicketItem:
+  - getKdsRouting:
+  - saveKdsRouting:
+receipt:
+  - listReceipts:
+  - getReceipt:
+  - getReceiptItems:
+  - getReceiptPayments:
+  - createReceipt:
+  - updateReceiptStatus:
+report:
+  - salesInRange:
+  - topSellingItems:
+  - expensesInRange:
+  - lowStockItems:
+shift:
+  - listShifts:
+  - getShift:
+  - saveShift:
+  - getCashMovements:
+  - saveCashMovement:
+store:
+  - listStores:
+  - getStore:
+  - saveStore:
+  - deleteStore:
+  - getSettings:
+  - saveSetting:
+sync:
+  - push:
+  - pull:

@@ -1,0 +1,5 @@
+class: SyncRequest
+fields:
+  storeId: String
+  records: List<SyncRecord>
+  clientTimestamp: DateTime
